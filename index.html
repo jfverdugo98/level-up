@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=20">
+  <link rel="stylesheet" href="css/styles.css?v=22">
 </head>
 <body data-page="home">
   <main>
@@ -71,22 +71,22 @@
         </div>
         <div class="coming-card ps">
           <span class="tag">BAJO PEDIDO</span>
-          <h3>PlayStation 4 y 5</h3>
-          <p>También trabajamos PlayStation. Por ahora las PS4 y PS5 están agotadas, pero estamos consiguiendo más: escríbenos y te avisamos apenas llegue una.</p>
+          <h3>PlayStation 5</h3>
+          <p>La PS5 la traemos a pedido: escríbenos y la conseguimos para ti. ¿Buscas PS4? Ya tenemos disponible en el catálogo.</p>
           <a class="btn btn-blue btn-sm" id="waPs" target="_blank" rel="noopener">Consultar</a>
         </div>
       </div>
     </section>
   </main>
 
-  <script src="js/config.js?v=20"></script>
-  <script src="data/productos.js?v=20"></script>
-  <script src="data/fotos.js?v=20"></script>
-  <script src="js/layout.js?v=20"></script>
-  <script src="js/catalogo.js?v=20"></script>
+  <script src="js/config.js?v=22"></script>
+  <script src="data/productos.js?v=22"></script>
+  <script src="data/fotos.js?v=22"></script>
+  <script src="js/layout.js?v=22"></script>
+  <script src="js/catalogo.js?v=22"></script>
   <script>
     document.getElementById("heroWa").href = waLink();
-    document.getElementById("waPs").href = waLink("¡Hola Level Up! 🎮 ¿Tienen disponible PlayStation 4 o 5?");
+    document.getElementById("waPs").href = waLink("¡Hola Level Up! 🎮 Quiero encargar una PlayStation 5 a pedido.");
     document.getElementById("waSwitch2").href = waLink("¡Hola Level Up! 🎮 Quiero que me avisen cuando llegue la Nintendo Switch 2.");
     document.getElementById("destacados").innerHTML =
       PRODUCTOS.filter((p) => p.destacado && p.disponible).slice(0, 4).map(renderCard).join("");
