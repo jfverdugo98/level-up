@@ -161,6 +161,7 @@ window.PRODUCTOS = [
     incluye: ["Consola Switch V1", "Joy-Con grises", "Base (dock)", "Joy-Con Grip", "Correas (straps)", "Cable HDMI", "Cargador original", "microSD SanDisk 64 GB edición Zelda"],
     specs: { "Modelo": "Switch V1 (HAC-001)", "Pantalla": "LCD 6,2\"", "Almacenamiento interno": "32 GB", "Almacenamiento extra": "microSD 64 GB", "Modos de juego": "TV, sobremesa y portátil" },
     disponible: true,
+    destacado: true,
     emoji: "🗡️",
   },
   {
@@ -285,6 +286,7 @@ window.PRODUCTOS = [
     incluye: ["Pro Controller"],
     specs: { "Compatibilidad": "Nintendo Switch" },
     disponible: true,
+    destacado: true,
     emoji: "🎮",
   },
   {
