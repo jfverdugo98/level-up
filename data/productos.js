@@ -79,8 +79,8 @@ window.PRODUCTOS = [
     detalle: "Switch OLED blanca usada, bien cuidada y funcionando perfecto. Pantalla OLED de 7\", base blanca con puerto LAN y 64 GB internos. Revisada y probada: pantalla, Joy-Con, carga y conexión al TV.",
     incluye: ["Consola Switch OLED", "Joy-Con blancos", "Base (dock) blanca", "Joy-Con Grip", "Cargador y cable HDMI", "Caja original"],
     specs: { "Modelo": "Switch OLED (HEG-001)", "Pantalla": "OLED 7\"", "Almacenamiento interno": "64 GB", "Modos de juego": "TV, sobremesa y portátil" },
-    disponible: true,
-    destacado: true,
+    disponible: false,
+    destacado: false,
     emoji: "🎮",
   },
   {
@@ -191,8 +191,8 @@ window.PRODUCTOS = [
     detalle: "PlayStation 4 Slim negra de 1 TB, más compacta y silenciosa que la original. Lista para conectar y jugar: incluye control DualShock 4, cable HDMI y cable de poder. Revisada y probada antes de la venta.",
     incluye: ["Consola PS4 Slim 1 TB", "Control DualShock 4", "Cable HDMI", "Cable de poder"],
     specs: { "Modelo": "PS4 Slim", "Almacenamiento": "1 TB", "Color": "Negro" },
-    disponible: true,
-    destacado: true,
+    disponible: false,
+    destacado: false,
     emoji: "🎮",
   },
   {
@@ -347,7 +347,7 @@ window.PRODUCTOS = [
     detalle: "Mario Kart 8 Deluxe para Nintendo Switch: carreras con Mario y sus amigos, modo batalla y multijugador en la misma consola o en línea. Juego físico en cartucho, con su caja.",
     incluye: ["Cartucho del juego", "Caja original"],
     specs: { "Plataforma": "Nintendo Switch", "Formato": "Físico (cartucho)", "Jugadores en la misma consola": "1 a 4" },
-    disponible: true,
+    disponible: false,
     emoji: "🏎️",
   },
   {
@@ -392,7 +392,7 @@ window.PRODUCTOS = [
     detalle: "Super Mario Party Jamboree para Nintendo Switch: tableros, minijuegos y diversión para toda la familia. Juego físico en cartucho, con su caja.",
     incluye: ["Cartucho del juego", "Caja original"],
     specs: { "Plataforma": "Nintendo Switch", "Formato": "Físico (cartucho)", "Jugadores en la misma consola": "1 a 4" },
-    disponible: true,
+    disponible: false,
     emoji: "🎲",
   },
   {
